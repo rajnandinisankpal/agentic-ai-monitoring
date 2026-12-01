@@ -1,0 +1,6 @@
+{
+  "name": "SentinelTrace — Agentic AI Monitoring System",
+  "description": "Contextual LLM-powered monitoring, failure detection, explainable scoring, and benchmark evaluation for autonomous AI agent execution traces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
